@@ -1,0 +1,208 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Special+Gothic+Condensed+One&display=swap');
+
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+body{
+    background: url(asset/bg.jpg);
+    width: 100%;
+    height: 100dvh;
+    background-size: cover;
+    background-position: center;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100dvh;
+    /* background-color: rgba(0,0,0,0.5); */
+    backdrop-filter: blur(4px);
+}
+
+.main-container  {
+    /* border: solid; */
+    width: 400px;
+    height: 600px;
+    z-index: 1;
+    background: linear-gradient( to top, rgba(0,0,0,0.15), rgba(255,255,255,0.15) );
+    border-radius: 20px;
+    backdrop-filter: blur(80px);
+    padding: 20px;
+    
+}
+
+/* input-container */
+.input-container {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.city-input {
+    width: 100%;
+    padding: 10px 50px 10px 16px;
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background: rgba(0,0,0,0.15);
+    outline: none;
+    font-weight: 500;
+    transition: 0.25s border;
+}
+.city-input:focus {
+    border: 3px solid rgba(0,0,0,0.15);
+}
+.city-input::placeholder {
+    color: white;
+
+    font-size: 14px;
+    font-weight: 300;
+}
+.search-button {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(255,255,255,0.14);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.search-button:hover {
+    background: rgba(255,255,255,0.25);
+}
+.search-icon {
+    color: white;
+    width: 18px;
+    height: 18px;
+}
+.search-button:focus-visible {
+    outline: 2px solid rgba(255,255,255,0.8);
+    outline-offset: 2px;
+}
+
+/* weather infor section */
+.weather-infor{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.location-date-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.weather-summary-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.weather-icon{
+    width: 120px;
+    height: 120px;
+
+
+}
+
+.weather-summary-info{
+    text-align: end;
+}
+
+.weather-condition-container{
+    display: flex;
+
+    justify-content: space-between;
+    margin-right: 4px;
+    margin-left: 4px;
+}
+
+.condition{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.forecast-item-container{
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    padding-bottom: 12px;
+
+}
+.forecast-item-container::-webkit-scrollbar{
+    height: 8px;
+
+}
+.forecast-item-container::-webkit-scrollbar-thumb{
+    background: rgba(16, 15, 15, 0.15);
+    border-radius: 99px;
+}
+.forecast-item-container::-webkit-scrollbar-track{
+    background: rgba(220, 217, 217, 0.027);
+    border-radius: 99px;
+}
+
+
+.forecast-item{
+    min-width: 70px;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+.forecast-item:hover{
+    background: rgba(0,0,0,0.15);
+}
+
+.forecast-item-img{
+    width: 100px;
+    height: 80px;
+
+    
+}
+
+/* section message */
+.section-message{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 17px;
+    margin-top: 20%;
+}
+.section-message img{
+    height: 250px;
+    width: fit-content;
+}
